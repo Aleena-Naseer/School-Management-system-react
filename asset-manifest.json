@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/School-Management-system-react/static/css/main.a8e3808d.css",
+    "main.js": "/School-Management-system-react/static/js/main.177967bc.js",
+    "static/media/bootstrap-icons.woff?": "/School-Management-system-react/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/School-Management-system-react/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/image6.PNG": "/School-Management-system-react/static/media/image6.430ac94ff04d89f5829d.PNG",
+    "index.html": "/School-Management-system-react/index.html",
+    "main.a8e3808d.css.map": "/School-Management-system-react/static/css/main.a8e3808d.css.map",
+    "main.177967bc.js.map": "/School-Management-system-react/static/js/main.177967bc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8e3808d.css",
+    "static/js/main.177967bc.js"
+  ]
+}
